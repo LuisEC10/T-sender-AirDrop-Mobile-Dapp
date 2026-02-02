@@ -20,7 +20,7 @@ El objetivo es simplificar el proceso de enviar tokens a múltiples direcciones:
 
 Este proyecto utiliza las herramientas más modernas del ecosistema Web3 (2025):
 
-* **Frontend:** React Native (Expo SDK 50+), TypeScript.
+* **Frontend:** React Native, TypeScript.
 * **Styling:** NativeWind (Tailwind CSS para móvil).
 * **Blockchain Interaccion:** Wagmi v2 + Viem (Hooks reactivos y alto rendimiento).
 * **Smart Contracts:** Solidity + Foundry (para el contrato de distribución).
