@@ -60,4 +60,4 @@ La lógica de distribución utiliza un contrato custom `TSender.sol`.
 Este software es para propósitos educativos y de prueba. Asegúrate de auditar el código antes de usarlo en Mainnet con fondos reales.
 
 ---
-Hecho con 🚀 por LuisEC10
+Hecho con 🚀 por LuisEC10 :D
